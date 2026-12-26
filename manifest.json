@@ -1,0 +1,16 @@
+{
+  "name": "chess.dih v1.0",
+  "short_name": "chess.dih",
+  "description": "Cờ vua đầy đủ tính năng với Stockfish, 6 Bot 2D, câu đố, bài học, phòng online và giao diện Glass cho Android.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d1311",
+  "theme_color": "#0d1311",
+  "icons": [
+    { "src": "./icons/chess-dih-glass.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "./icons/chess-dih-dark.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/chess-dih-gold.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/chess-dih-light.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
